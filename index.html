@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator Brain AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calculator">
+    <h1>🧠 CALCULATOR BRAIN</h1>
+    <p>Smart Calculator Assistant</p>
+
+    <input id="display" placeholder="Enter calculation">
+
+    <div class="buttons">
+      <button onclick="clearDisplay()">AC</button>
+      <button onclick="backspace()">DEL</button>
+      <button onclick="add('/')">÷</button>
+      <button onclick="add('*')">×</button>
+
+      <button onclick="add('7')">7</button>
+      <button onclick="add('8')">8</button>
+      <button onclick="add('9')">9</button>
+      <button onclick="add('-')">−</button>
+
+      <button onclick="add('4')">4</button>
+      <button onclick="add('5')">5</button>
+      <button onclick="add('6')">6</button>
+      <button onclick="add('+')">+</button>
+
+      <button onclick="add('1')">1</button>
+      <button onclick="add('2')">2</button>
+      <button onclick="add('3')">3</button>
+      <button onclick="calculate()">=</button>
+
+      <button onclick="add('0')">0</button>
+      <button onclick="add('.')">.</button>
+      <button onclick="explain()">BRAIN</button>
+    </div>
+
+    <h3 id="result">Your answer appears here</h3>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
